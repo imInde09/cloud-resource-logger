@@ -5,9 +5,9 @@
 
 ## Download Statistics
 
-![Total Downloads](https://img.shields.io/badge/total_downloads-2505-blue)
+![Total Downloads](https://img.shields.io/badge/total_downloads-2541-blue)
 ![Downloads This Week](https://img.shields.io/badge/this_week-0-green)
-![Downloads Last Month](https://img.shields.io/badge/last_month-294-yellow)
+![Downloads Last Month](https://img.shields.io/badge/last_month-325-yellow)
 
 ## Installation
 
